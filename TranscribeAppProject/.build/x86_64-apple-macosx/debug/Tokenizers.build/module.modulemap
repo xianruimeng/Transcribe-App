@@ -1,0 +1,4 @@
+module Tokenizers {
+    header "/Users/xianrui/code/transcribe/TranscribeAppProject/.build/x86_64-apple-macosx/debug/Tokenizers.build/Tokenizers-Swift.h"
+    requires objc
+}

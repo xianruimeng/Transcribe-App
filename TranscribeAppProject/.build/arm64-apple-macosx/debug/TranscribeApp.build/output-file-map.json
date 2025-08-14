@@ -1,0 +1,17 @@
+{
+  "": {
+    "swift-dependencies": "/Users/xianrui/code/transcribe/TranscribeAppProject/.build/arm64-apple-macosx/debug/TranscribeApp.build/master.swiftdeps"
+  },
+  "/Users/xianrui/code/transcribe/TranscribeAppProject/Sources/TranscribeApp/App.swift": {
+    "dependencies": "/Users/xianrui/code/transcribe/TranscribeAppProject/.build/arm64-apple-macosx/debug/TranscribeApp.build/App.d",
+    "object": "/Users/xianrui/code/transcribe/TranscribeAppProject/.build/arm64-apple-macosx/debug/TranscribeApp.build/App.swift.o",
+    "swiftmodule": "/Users/xianrui/code/transcribe/TranscribeAppProject/.build/arm64-apple-macosx/debug/TranscribeApp.build/App~partial.swiftmodule",
+    "swift-dependencies": "/Users/xianrui/code/transcribe/TranscribeAppProject/.build/arm64-apple-macosx/debug/TranscribeApp.build/App.swiftdeps"
+  },
+  "/Users/xianrui/code/transcribe/TranscribeAppProject/Sources/TranscribeApp/ContentView.swift": {
+    "dependencies": "/Users/xianrui/code/transcribe/TranscribeAppProject/.build/arm64-apple-macosx/debug/TranscribeApp.build/ContentView.d",
+    "object": "/Users/xianrui/code/transcribe/TranscribeAppProject/.build/arm64-apple-macosx/debug/TranscribeApp.build/ContentView.swift.o",
+    "swiftmodule": "/Users/xianrui/code/transcribe/TranscribeAppProject/.build/arm64-apple-macosx/debug/TranscribeApp.build/ContentView~partial.swiftmodule",
+    "swift-dependencies": "/Users/xianrui/code/transcribe/TranscribeAppProject/.build/arm64-apple-macosx/debug/TranscribeApp.build/ContentView.swiftdeps"
+  }
+}

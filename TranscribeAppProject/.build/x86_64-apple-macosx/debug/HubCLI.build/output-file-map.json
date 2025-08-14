@@ -1,0 +1,11 @@
+{
+  "": {
+    "swift-dependencies": "/Users/xianrui/code/transcribe/TranscribeAppProject/.build/x86_64-apple-macosx/debug/HubCLI.build/master.swiftdeps"
+  },
+  "/Users/xianrui/code/transcribe/TranscribeAppProject/.build/checkouts/swift-transformers/Sources/HubCLI/HubCLI.swift": {
+    "dependencies": "/Users/xianrui/code/transcribe/TranscribeAppProject/.build/x86_64-apple-macosx/debug/HubCLI.build/HubCLI.d",
+    "object": "/Users/xianrui/code/transcribe/TranscribeAppProject/.build/x86_64-apple-macosx/debug/HubCLI.build/HubCLI.swift.o",
+    "swiftmodule": "/Users/xianrui/code/transcribe/TranscribeAppProject/.build/x86_64-apple-macosx/debug/HubCLI.build/HubCLI~partial.swiftmodule",
+    "swift-dependencies": "/Users/xianrui/code/transcribe/TranscribeAppProject/.build/x86_64-apple-macosx/debug/HubCLI.build/HubCLI.swiftdeps"
+  }
+}

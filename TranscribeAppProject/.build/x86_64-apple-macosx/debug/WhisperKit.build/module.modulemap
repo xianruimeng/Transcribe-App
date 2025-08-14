@@ -1,0 +1,4 @@
+module WhisperKit {
+    header "/Users/xianrui/code/transcribe/TranscribeAppProject/.build/x86_64-apple-macosx/debug/WhisperKit.build/WhisperKit-Swift.h"
+    requires objc
+}

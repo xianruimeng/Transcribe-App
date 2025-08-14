@@ -1,0 +1,4 @@
+module Hub {
+    header "/Users/xianrui/code/transcribe/TranscribeAppProject/.build/arm64-apple-macosx/debug/Hub.build/Hub-Swift.h"
+    requires objc
+}

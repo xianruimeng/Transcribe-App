@@ -1,0 +1,4 @@
+module ArgumentParserToolInfo {
+    header "/Users/xianrui/code/transcribe/TranscribeAppProject/.build/x86_64-apple-macosx/debug/ArgumentParserToolInfo-tool.build/ArgumentParserToolInfo-Swift.h"
+    requires objc
+}

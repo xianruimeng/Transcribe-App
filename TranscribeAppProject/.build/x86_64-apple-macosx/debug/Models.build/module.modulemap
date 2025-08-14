@@ -1,0 +1,4 @@
+module Models {
+    header "/Users/xianrui/code/transcribe/TranscribeAppProject/.build/x86_64-apple-macosx/debug/Models.build/Models-Swift.h"
+    requires objc
+}
